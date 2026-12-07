@@ -30,8 +30,6 @@
 | [MCU-IMDE-Tools-for-vscode](https://github.com/ingenic-official/MCU-IMDE-Tools-for-vscode) | IMDE 的 VS Code 扩展，支持工程配置、构建和产物分析。可从 [Releases](https://github.com/ingenic-official/MCU-IMDE-Tools-for-vscode/releases/latest) 下载。 |
 | [MCU-IMDE-OpenProject](https://github.com/ingenic-official/MCU-IMDE-OpenProject) | MCU 实战项目入口，可按应用场景查找参考项目。 |
 
-SDK 和 OpenProject 目前需要仓库访问权限。
-
 ## 官方链接
 
 - [君正官网](https://www.ingenic.com.cn/)

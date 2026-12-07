@@ -30,8 +30,6 @@ Find firmware, IMDE development tools, and example projects for Ingenic MCUs. St
 | [MCU-IMDE-Tools-for-vscode](https://github.com/ingenic-official/MCU-IMDE-Tools-for-vscode) | IMDE extension for configuring and building projects in VS Code and inspecting build artifacts. Download it from [Releases](https://github.com/ingenic-official/MCU-IMDE-Tools-for-vscode/releases/latest). |
 | [MCU-IMDE-OpenProject](https://github.com/ingenic-official/MCU-IMDE-OpenProject) | Reference MCU projects organized around practical use cases. |
 
-The SDK and OpenProject repositories currently require access.
-
 ## Official links
 
 - [Ingenic website](https://www.ingenic.com.cn/)
