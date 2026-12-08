@@ -34,4 +34,5 @@
 
 - [君正官网](https://www.ingenic.com.cn/)
 - [君正论坛](https://forum.ingenic.com/)
+- [君正 MCU Workbench](https://www.ingenic.com.cn/workbench/)
 
