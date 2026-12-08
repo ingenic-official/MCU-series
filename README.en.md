@@ -34,5 +34,5 @@ Find firmware, IMDE development tools, and example projects for Ingenic MCUs. St
 
 - [Ingenic website](https://www.ingenic.com.cn/)
 - [Ingenic forum](https://forum.ingenic.com/)
-- [Ingenic MCU Workbench](https://www.ingenic.com.cn/workbench/)
+- [Ingenic Workbench](https://www.ingenic.com.cn/workbench/)
 
